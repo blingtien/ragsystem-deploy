@@ -1,0 +1,19 @@
+.env
+rag_storage/
+uploads/
+output/
+__pycache__/
+*.pyc
+node_modules/
+# 模型文件和缓存
+RAG-Anything/api/models/
+models/
+*.bin
+*.safetensors
+*.onnx
+# 模型文件和缓存
+RAG-Anything/api/models/
+models/
+*.bin
+*.safetensors
+*.onnx
